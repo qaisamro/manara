@@ -53,3 +53,13 @@ npm run dev
 - `php vendor/bin/phpunit` من مجلد `backend`.
 - اختبارات المتصفح عبر `npm run e2e` على قاعدة SQLite تجريبية مستقلة.
 - [التثبيت](INSTALLATION.md) · [دليل العرض](DEMO_GUIDE.md) · [المعمارية](ARCHITECTURE.md) · [واجهات API](API_DOCUMENTATION.md) · [قاعدة البيانات](DATABASE_SCHEMA.md) · [تقرير الاختبارات](TEST_REPORT.md)
+
+## كتالوج المساقات على الإنتاج
+
+يحتوي [الكتالوج العام](backend/database/demo/production-course-catalog.json) على أسماء المساقات الحالية وعدد موادها المنشورة. لاستيراد أسماء المساقات إلى قاعدة التجربة وربطها بحسابات العرض، شغّل من مجلد `backend` بعد التهيئة الأساسية:
+
+```powershell
+php artisan db:seed --class=PublicCourseCatalogSeeder
+```
+
+يمثل عدد المواد في الكتالوج ما كان منشورًا على الإنتاج وقت التصدير. يهيّئ المستورد المساقات وتسجيلات التجربة، ويمكن رفع ملفات تعليمية مصرّح بنشرها من واجهة المدرّس.
