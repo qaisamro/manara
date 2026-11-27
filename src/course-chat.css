@@ -1,0 +1,92 @@
+.course-chat-host, .shell--chat .workspace { min-inline-size: 0; }
+.card.course-chat {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  min-block-size: 0;
+  padding: 0;
+  margin: 0;
+  border-radius: 1.15rem;
+  background: #fff;
+  color: #11253d;
+}
+.course-chat-heading, .course-chat-toolbar, .course-chat-composer, .course-chat-thread-edit { padding: .7rem clamp(.85rem, 3vw, 1.5rem); }
+.course-chat-heading, .course-chat-toolbar { padding-block: .4rem; }
+.course-chat-heading { display: flex; align-items: center; gap: .65rem; background: #f5f8fd; border-radius: 1.15rem 1.15rem 0 0; }
+.course-chat-heading h1 { flex: 1; min-inline-size: 0; margin: 0; font-size: clamp(1rem, 2.2vw, 1.55rem); overflow-wrap: anywhere; }
+.course-chat-heading > svg { flex: none; color: #2563eb; }
+.course-chat-toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .55rem; border-bottom: 1px solid #dbe5ee; }
+.course-chat-toolbar label { min-inline-size: 0; margin: 0; }
+.course-chat-toolbar select { width: 100%; text-overflow: ellipsis; }
+.course-chat-toolbar .actions { margin: 0; gap: .35rem; flex-wrap: nowrap; }
+.course-chat-thread-edit { border-bottom: 1px solid #dbe5ee; }
+.course-chat > p, .course-chat > button { margin: .25rem .85rem; }
+.course-chat .course-chat-log {
+  flex: 1 1 auto;
+  min-block-size: 12rem;
+  max-block-size: 72dvh;
+  min-inline-size: 0;
+  overflow: auto;
+  padding: .9rem clamp(.75rem, 4vw, 2.25rem) 1rem;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.course-chat-turn { display: grid; min-inline-size: 0; gap: .9rem; margin: 0 auto 1.3rem; max-inline-size: 70rem; }
+.course-chat-line { display: flex; min-inline-size: 0; align-items: flex-start; gap: .5rem; }
+.course-chat-line > svg { flex: none; color: #2563eb; margin-top: .35rem; }
+.course-chat-line.outgoing { flex-direction: row-reverse; }
+.course-chat .course-chat-log .bubble { min-inline-size: 0; max-inline-size: calc(100% - 1.8rem); overflow-wrap: anywhere; }
+.course-chat .course-chat-log .user-bubble { max-inline-size: min(86%, 38rem); background: #e8f0ff; color: #11253d; border: 1px solid #c8dbff; white-space: pre-wrap; }
+.course-chat .course-chat-log .incoming .bubble { flex: 1 1 0; width: auto; background: #fff; border: 1px solid #dbe5ee; padding: clamp(.65rem, 2vw, 1rem); }
+.course-chat-speaker { display: block; margin-block-end: .35rem; color: #1e40af; font-size: .83rem; }
+.course-chat .bubble footer { display: flex; flex-wrap: wrap; gap: .45rem; font-size: .74rem; color: #475569; }
+.course-chat .typing { color: #2563eb; }
+.course-chat-log .course-chat-empty { text-align: center; color: #475569; margin-block: 2rem; }
+.course-chat-composer { flex: none; border-top: 1px solid #dbe5ee; background: #f8fafc; border-radius: 0 0 1.15rem 1.15rem; display: grid; gap: .4rem; }
+.course-chat-composer label { margin: 0; }
+.course-chat-composer fieldset { margin: 0; min-inline-size: 0; padding: .25rem .6rem; display: flex; flex-wrap: wrap; gap: .2rem .75rem; }
+.course-chat-input-row { display: flex; align-items: end; gap: .45rem; min-inline-size: 0; }
+.course-chat-entry { display: flex; align-items: end; gap: .5rem; padding: .35rem; border: 1px solid #b9cceb; border-radius: .85rem; background: white; }
+.course-chat-input-row .course-chat-entry { flex: 1; min-inline-size: 0; }
+.course-chat-entry:focus-within { border-color: #2563eb; }
+.course-chat-entry label { flex: 1; min-inline-size: 0; }
+.course-chat-entry textarea { display: block; min-block-size: 3.1rem; max-block-size: 8rem; width: 100%; resize: vertical; border: 0; background: transparent; line-height: 1.45; padding-block: .4rem; }
+.course-chat-entry > button { flex: none; min-block-size: 2.75rem; }
+.course-chat-options { position: relative; flex: none; font-size: .85rem; }
+.course-chat-options summary { display: flex; align-items: center; gap: .4rem; min-block-size: 44px; padding: .45rem; cursor: pointer; color: #334e73; }
+.course-chat-options-panel { position: absolute; z-index: 2; inset-inline-end: 0; inset-block-end: calc(100% + .5rem); inline-size: min(19rem, calc(100vw - 2rem)); max-block-size: 45dvh; overflow: auto; padding: .65rem; background: #fff; border: 1px solid #ccd9e9; border-radius: .75rem; box-shadow: 0 8px 24px #11253d1f; }
+.course-chat .chat-markdown { min-inline-size: 0; font-size: clamp(1.075rem, 1.55vw, 1.2rem); line-height: 1.85; }
+.course-chat .chat-markdown p:first-child { margin-top: 0; }
+.course-chat .chat-markdown p:last-child { margin-bottom: .3rem; }
+.course-chat .chat-markdown pre { max-inline-size: 100%; overflow: auto; direction: ltr; text-align: left; background: #eef2f6; padding: .65rem; border-radius: .5rem; }
+.course-chat .chat-markdown .katex-display { max-inline-size: 100%; overflow: auto; }
+.course-chat-sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (min-height: 500px) {
+  .shell.shell--chat { block-size: 100dvh; min-block-size: 0; grid-template-rows: minmax(0, 1fr); }
+  .shell--chat > aside { block-size: 100dvh; min-block-size: 0; overflow: auto; }
+  .shell--chat .workspace { display: flex; flex-direction: column; min-block-size: 0; }
+  .shell--chat .workspace > header { display: none; }
+  .shell--chat .workspace main { flex: 1; width: 100%; max-width: none; margin: 0; min-block-size: 0; display: flex; flex-direction: column; padding: .35rem clamp(.45rem, 2vw, 1.35rem); }
+  .shell--chat .workspace .breadcrumbs { display: none; }
+  .shell--chat .course-chat-host:not([hidden]) { flex: 1; min-block-size: 0; display: flex; }
+  .shell--chat .course-chat { flex: 1; }
+  .shell--chat .course-chat .course-chat-log { flex: 1 1 0; min-block-size: 0; max-block-size: none; }
+}
+@media (max-width: 760px) and (min-height: 500px) {
+  .shell.shell--chat { display: flex; flex-direction: column; }
+  .shell.shell--chat > aside { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; block-size: auto; inline-size: 100%; flex: none; }
+  .shell--chat > aside .brand, .shell--chat .workspace > header { display: none; }
+  .shell--chat > aside .nav { min-inline-size: 0; margin: 0; }
+  .shell--chat > aside .exit { white-space: nowrap; }
+  .shell--chat .workspace { flex: 1; }
+  .shell--chat .workspace main { padding-inline: .45rem; }
+  .course-chat-heading, .course-chat-toolbar, .course-chat-composer { padding-block: .35rem; }
+}
+@media (max-width: 600px) {
+  .course-chat-heading, .course-chat-toolbar, .course-chat-composer, .course-chat .course-chat-log { padding-inline: .6rem; }
+  .course-chat-heading > svg { width: 1.1rem; }
+  .course-chat-toolbar label { flex-basis: 8rem; }
+  .course-chat-toolbar button, .course-chat-heading button { padding-inline: .5rem; }
+  .course-chat-new span, .course-chat-options summary span { display: none; }
+  .course-chat-entry > button { font-size: .8rem; padding-inline: .55rem; }
+}

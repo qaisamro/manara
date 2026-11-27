@@ -1,0 +1,62 @@
+.communication { --comm-line: #dce6f2; --comm-muted: #4a5e78; display: grid; gap: 1.35rem; inline-size: 100%; max-inline-size: 90rem; margin-inline: auto; }
+.communication :is(h1, h2, h3, h4, p) { margin: 0; }
+.communication-hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; flex-wrap: wrap; gap: clamp(.85rem, 2.5vw, 1.65rem); min-block-size: 10rem; padding: clamp(1.15rem, 3.25vw, 2.6rem); border-radius: 1.3rem; color: #fff; background: linear-gradient(115deg, #11253d 12%, #14365a 69%, #174d84); box-shadow: 0 12px 28px #11253d1c; }
+.communication-hero::before { content: ""; position: absolute; z-index: -1; inset-block-start: -8rem; inset-inline-end: -4rem; inline-size: 25rem; aspect-ratio: 1; border-radius: 50%; border: 1px solid #e5a93d32; box-shadow: 0 0 0 2.75rem #f7c5660a, 0 0 0 5.5rem #f7c5660a; pointer-events: none; }
+.communication-hero-mark { display: grid; place-items: center; inline-size: clamp(2.85rem, 7vw, 4.2rem); aspect-ratio: 1; flex: none; color: #ffd88e; border: 1px solid #e5a93d65; background: #e5a93d1e; border-radius: 1rem; }
+.communication-hero-mark svg { max-inline-size: 65%; }
+.communication-hero-copy { flex: 1 1 10rem; min-inline-size: 0; }
+.communication-hero h1 { color: #fff; font-size: clamp(1.65rem, 4vw, 2.65rem); }
+.communication-course { display: flex; align-items: center; gap: .45rem; margin-block-start: .45rem; color: #e5eef9; font-size: .93rem; overflow-wrap: anywhere; }
+.communication-course svg { flex: none; color: #ffd88e; }
+.communication button { display: inline-flex; justify-content: center; align-items: center; gap: .45rem; min-block-size: 2.65rem; }
+.communication .communication-create { color: #18273a; background: #ffda93; border: 1px solid #ffda93; box-shadow: 0 4px 12px #11253d35; font-weight: 800; }
+.communication .communication-create:hover { background: #ffe6b4; }
+.communication-layout { display: grid; align-items: start; gap: 1.15rem; grid-template-columns: minmax(0, 1fr); }
+.communication-layout.has-roster { grid-template-columns: minmax(0, 1fr) minmax(13rem, 17rem); }
+.communication-feed { display: grid; gap: .95rem; min-inline-size: 0; }
+.communication-feed-title { font-size: 1.3rem; padding-inline: .15rem; }
+.communication-surface { min-inline-size: 0; padding: clamp(.9rem, 2vw, 1.35rem); border: 1px solid var(--comm-line); border-radius: 1.1rem; background: #fff; box-shadow: 0 3px 12px #11253d08; }
+.communication-post { display: grid; gap: .82rem; }
+.communication-post h3 { font-size: clamp(1.15rem, 1.8vw, 1.45rem); overflow-wrap: anywhere; }
+.communication-post-meta, .communication-submission-head, .communication-roster-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; }
+.communication-post-meta time { font-size: .82rem; color: var(--comm-muted); }
+.communication-tag, .communication-grade, .communication-count { display: inline-flex; align-items: center; gap: .35rem; border-radius: 2rem; font-size: .82rem; font-weight: 800; padding: .2rem .65rem; background: #eaf2fe; color: #1e4c93; }
+.communication-tag--announcement { background: #fff2d7; color: #754206; }
+.communication-tag--assignment { background: #e1f4ee; color: #185746; }
+.communication-tag--message { background: #eeeafb; color: #533697; }
+.communication-text { white-space: pre-wrap; overflow-wrap: anywhere; color: #293f59; line-height: 1.85; }
+.communication .communication-attachment { justify-self: start; max-inline-size: 100%; justify-content: start; border-radius: .65rem; background: #f2f7fd; border: 1px solid #dce7f5; text-align: start; }
+.communication-attachment span { overflow-wrap: anywhere; }
+.communication-attachment :is(svg, .communication-download-label) { flex: none; }
+.communication-download-label { font-size: .75rem; color: var(--comm-muted); }
+.communication-disclosure > summary { display: flex; align-items: center; justify-content: space-between; gap: .5rem; list-style: none; margin: 0; min-block-size: 2.55rem; color: #24496e; font-weight: 750; }
+.communication-disclosure > summary::-webkit-details-marker { display: none; }
+.communication-disclosure > summary > span, .communication-roster-heading > span:first-child, .communication-assignment h4 { display: inline-flex; align-items: center; gap: .45rem; }
+.communication-disclosure[open] > summary > svg { transform: rotate(180deg); }
+.communication-replies { border-block-start: 1px solid var(--comm-line); padding-block-start: .3rem; }
+.communication-reply { display: flex; align-items: start; gap: .6rem; padding-block: .6rem; }
+.communication-reply > div { min-inline-size: 0; }
+.communication-avatar { display: grid; place-items: center; flex: none; inline-size: 2rem; aspect-ratio: 1; border-radius: 50%; background: #eaf1fa; color: #214575; font-weight: 800; font-size: .84rem; }
+.communication-roster h2 { font-size: 1.16rem; }
+.communication-roster ul { list-style: none; margin: .7rem 0 0; padding: 0; max-block-size: 25rem; overflow: auto; }
+.communication-roster li { display: flex; align-items: center; gap: .55rem; padding: .55rem 0; overflow-wrap: anywhere; }
+.communication-roster li + li { border-block-start: 1px solid #ecf0f7; }
+.communication-roster > p { margin-block-start: .6rem; color: var(--comm-muted); font-size: .9rem; }
+.communication-empty { min-block-size: 9rem; display: grid; justify-items: center; align-content: center; gap: .65rem; background: #fbfdff; border-style: dashed; color: var(--comm-muted); text-align: center; }
+.communication-assignment { display: grid; gap: .7rem; padding: clamp(.7rem, 2vw, 1rem); border: 1px solid #d9e7ed; border-radius: .85rem; background: #f5fafa; }
+.communication-assignment h4 { color: #214757; }
+.communication-submission { display: grid; gap: .45rem; min-inline-size: 0; background: #fff; border: 1px solid var(--comm-line); border-radius: .75rem; padding: .8rem; }
+.communication-form-row { display: grid; grid-template-columns: minmax(6.75rem, 1fr) minmax(0, 2fr); gap: .7rem; }
+.communication :is(input, select, textarea) { min-inline-size: 0; border-color: #bfcedf; }
+.communication :is(button, summary, input, select, textarea):focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }
+.communication .communication-create:focus-visible { outline-color: #ffda93; }
+.communication-pagination { display: flex; align-items: center; justify-content: center; gap: .7rem; }
+@media (max-width: 850px) {
+  .communication-layout.has-roster { grid-template-columns: minmax(0, 1fr); }
+  .communication-roster ul { max-block-size: 12rem; }
+}
+@media (max-width: 450px) {
+  .communication-hero { min-block-size: auto; }
+  .communication .communication-create { inline-size: 100%; }
+  .communication-form-row { grid-template-columns: 1fr; gap: 0; }
+}

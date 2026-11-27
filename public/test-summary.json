@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-24",
+  "phpunit": 19,
+  "assertions": 246,
+  "vitest": 2,
+  "playwright": 3
+}

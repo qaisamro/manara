@@ -1,0 +1,1 @@
+{"text":"أي أمر يقرأ البيانات من جدول؟","objective":"تمييز أمر القراءة","answer":"SELECT","explanation":"تستخدم SELECT لقراءة البيانات.","misconception":"الخلط بين القراءة وتعديل السجلات.","quote":"تقرأ SELECT البيانات من جدول.","kind":"mcq","level":"فهم","options":["SELECT","UPDATE","DELETE","INSERT"]}

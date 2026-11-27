@@ -1,0 +1,26 @@
+.mastery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; color: #11253d; }
+.mastery-banner, .mastery-recommendation { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-radius: 1rem; padding: 1.3rem; }
+.mastery-banner { background: #11253d; color: #fff; border-inline-start: .35rem solid #e5a93d; }
+.mastery-banner h1 { color: inherit; margin-block: .25rem; }
+.mastery-banner strong { font-size: clamp(1.6rem, 4vw, 2.6rem); }
+.mastery-banner p, .mastery-banner small { color: #e2e8f0; margin: .2rem 0; }
+.mastery-banner svg { color: #e5a93d; }
+.mastery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .9rem; }
+.mastery-concept, .mastery-topic { display: grid; align-content: start; justify-items: start; gap: .6rem; text-align: start; padding: 1rem; background: #fff; border: 1px solid #dce5ef; border-radius: .85rem; }
+.mastery-concept { border-block-start: .25rem solid var(--mastery-accent); }
+.mastery-concept h2, .mastery-concept p { margin: 0; }
+.mastery-concept strong { font-size: 1.6rem; }
+.mastery-concept progress { accent-color: var(--mastery-accent); width: 100%; }
+.mastery [data-state="mastered"] { --mastery-accent: #15803d; --mastery-bg: #dcfce7; }
+.mastery [data-state="revision"] { --mastery-accent: #8a5a09; --mastery-bg: #fef3c7; }
+.mastery [data-state="support"] { --mastery-accent: #b91c1c; --mastery-bg: #fee2e2; }
+.mastery [data-state="insufficient"] { --mastery-accent: #475569; --mastery-bg: #eef2f7; }
+.mastery-legend { display: flex; flex-wrap: wrap; gap: .5rem; }
+.mastery-legend span, .mastery-state { border-radius: 1rem; background: var(--mastery-bg); color: var(--mastery-accent); padding: .22rem .65rem; font-weight: 700; }
+.mastery-recommendation { background: #eff6ff; border: 1px solid #bfdbfe; }
+.mastery-recommendation h2 { margin: 0; }
+.mastery-table { max-inline-size: 100%; overflow: auto; }
+.mastery-table table { border-collapse: separate; border-spacing: .2rem; min-width: 100%; }
+.mastery-table th, .mastery-table td { padding: .5rem; text-align: center; white-space: nowrap; }
+.mastery-table td[data-state] { color: var(--mastery-accent); background: var(--mastery-bg); border-radius: .3rem; }
+.mastery-resources li { margin-block: .75rem; }

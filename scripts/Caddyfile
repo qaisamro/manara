@@ -1,0 +1,17 @@
+{
+    skip_install_trust
+    storage file_system "{$MANARA_CADDY_STORAGE}"
+}
+
+https://manara.test {
+    tls internal
+    handle /api/* {
+        reverse_proxy {$MANARA_LAN_API}
+    }
+    handle {
+        root * "{$MANARA_LAN_ROOT}"
+        try_files {path} /index.html
+        file_server
+    }
+}
+

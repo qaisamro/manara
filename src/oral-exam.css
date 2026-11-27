@@ -1,0 +1,28 @@
+.oral-interview { display: grid; gap: .85rem; border-inline-start: 4px solid #2563eb; }
+.oral-interview h2, .oral-interview h3, .oral-interview p { margin: 0; }
+.oral-interview h2 { color: #11253d; }
+.oral-interview progress { inline-size: 100%; accent-color: #2563eb; }
+.oral-progress, .oral-interview .actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.oral-progress { justify-content: space-between; }
+.oral-progress [role=timer] { background: #fff3d8; color: #11253d; padding: .35rem .65rem; border-radius: .5rem; font-variant-numeric: tabular-nums; }
+.oral-settings-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .65rem; }
+.oral-interview label { display: block; }
+.oral-transcript {
+  display: block;
+  width: 100%;
+  min-height: 4.5rem;
+  margin-block-start: .35rem;
+  padding: .6rem .75rem;
+  border: 1px solid #dce5ef;
+  border-radius: .5rem;
+  background: #f7f9fc;
+  color: #11253d;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: none;
+}
+.oral-transcript.is-empty { color: #7088a3; font-size: .9rem; }
+.oral-interview form, .oral-interview details { display: grid; gap: .65rem; }
+.oral-interview details form { border-block-start: 1px solid #dce5ef; padding-block: .65rem; }
+.oral-interview input[type=checkbox] { width: auto; }
